@@ -94,7 +94,8 @@ html.school{
 	height: 2em;
 }
 .school form label + textarea{
-	padding-block: 1em;
+	padding-top: 1em;
+	padding-bottom: calc(1em - 3px);
 }
 .school form label + *::placeholder{
 	color: #f33;
