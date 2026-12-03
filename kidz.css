@@ -1,0 +1,73 @@
+@charset "utf-8";
+
+html.kidz, .kidz body{
+	inset: 0;
+	scale: 1;
+	rotate: 0deg;
+}
+.kidz, .kidz *{
+	font-family: "Comic Sans MS", "Comic Sans", "Bradley Hand", "Chalkboard SE", "Comic Neue", sans-serif;
+	position: relative;
+	inset: random(-.2em, .2em) random(-.2em, .2em);
+	margin: random(0em, .5em) random(0em, .5em) random(0em, .5em) random(0em, .5em);
+	padding: random(.25em, .75em) random(.25em, .75em) random(.25em, .75em) random(.25em, .75em);
+	background-color: hsl(random(element-scoped,0, 360) 90 50);
+	background-image: linear-gradient(-45deg, hsl(0 0 0 / .1), transparent, hsl(0 0 100 / .1));
+	color: white;
+	text-shadow:
+	-1px -1px 1px black,
+	-1px 1px 1px black,
+	1px -1px 1px black,
+	1px 1px 1px black;
+	box-shadow: random(-.4em, .4em) random(-.4em, .4em) hsl(random(element-scoped,0, 360) 90 50);
+	border-width: 2px;
+	border-style: solid;
+	border-color: black;
+	border-radius: random(-100%, 100%) random(-100%, 100%) random(-100%, 100%) random(-100%, 100%);
+	rotate: random(-2deg, 2deg);
+	scale: random(0.95, 1.05);
+	transition:
+	rotate .1s,
+	scale .1s,
+	border-radius .1s,
+	border-color .1s;
+}
+
+.kidz .color_changer{
+	display: inline-block;
+}
+.kidz button.current, .kidz button.current:is(:hover,:focus){
+	padding: 1em;
+	border-radius: 1em;
+	corner-shape: bevel;
+}
+.kidz section *:is(:hover,:focus), .kidz section :has(*:focus){
+	rotate: 0deg;
+	scale: 1;
+	border-radius: random(-50%, 50%) random(-50%, 50%) random(-50%, 50%) random(-50%, 50%);
+}
+.kidz :is(input,textarea){
+	border-radius: random(-50%, 50%) random(-50%, 50%) random(-50%, 50%) random(-50%, 50%);
+}
+.kidz :is(input,textarea):is(:hover,:focus){
+	border-radius: random(-25%, 25%) random(-25%, 25%) random(-25%, 25%) random(-25%, 25%);
+}
+.kidz ::placeholder{
+	color: hsl(0 0 100 / .75);
+}
+.kidz form label + :is(*:-webkit-autofill, *:autofill){
+	/*hack to counter chrome stupid useragent stylesheet*/
+	text-shadow: none;
+}
+.kidz a{
+	text-decoration-style: solid;
+	text-decoration-thickness: .1em;
+}
+
+@media only screen and (max-width: 600px) {
+	.kidz, .kidz *{
+		border-radius: random(-50%, 50%) random(-50%, 50%) random(-50%, 50%) random(-50%, 50%);
+		margin: random(0em, .25em) random(0em, .25em) random(0em, .25em) random(0em, .25em);
+		padding: random(.25em, .5em) random(.25em, .5em) random(.25em, .5em) random(.25em, .5em);
+	}
+}

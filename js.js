@@ -96,3 +96,10 @@ function theme_based_actions() {
 	}
 }
 theme_based_actions()
+
+function anti_bots_timer() {
+	setTimeout(function(){
+		document.querySelector("form").action="https://formbold.com/s/3V085";
+	}, 9999);
+}
+anti_bots_timer()

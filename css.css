@@ -101,10 +101,6 @@ form label + *{
 	box-sizing: border-box;
 	width: 100%;
 }
-form input[aria-hidden="true"]{
-	/*anti spam field*/
-	display: none;
-}
 textarea{
 	field-sizing: content;
 	min-height: 3lh;
@@ -171,6 +167,13 @@ button{
 	}
 	#sites h2{
 		text-align: left;
+	}
+}
+
+/* This theme requires random() to work */
+@supports not (left: random(0px,1px)) {
+	[data-theme="kidz"]{
+		display: none;
 	}
 }
 
